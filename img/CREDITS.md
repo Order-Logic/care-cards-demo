@@ -10,3 +10,5 @@ All photos are from [Unsplash](https://unsplash.com) and used under the [Unsplas
 | putih.jpg | https://images.unsplash.com/photo-1529429617124-95b109e86bb8 |
 | kiki.jpg | https://images.unsplash.com/photo-1561037404-61cd46aa615b |
 | belang.jpg | https://images.unsplash.com/photo-1588943211346-0908a1fb0b01 |
+
+`og.jpg`, the link-preview image, is a screenshot of the home page with the Comot photo above.
