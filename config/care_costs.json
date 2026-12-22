@@ -1,0 +1,17 @@
+{
+  "currency": "RM",
+  "note": "Default prices from SPCA Selangor's low-cost clinic list and public Malaysian price guides (retrieved December 2026). Rescuers replace them with their own vet's quote; every price on a card is editable.",
+  "sources": [
+    {"name": "SPCA Selangor - Spay & Neuter price list", "url": "https://www.spca.org.my/what-we-do/spay-neuter/"},
+    {"name": "Malaysia4u - vet costs guide (consultation RM35-80)", "url": "https://malaysia4u.com/vet-guide"},
+    {"name": "CompareHero - cat ownership costs (vet visit about RM150)", "url": "https://comparehero.my/money-tips/articles/cat-ownership-cost"}
+  ],
+  "items": {
+    "sterilization": {"label": "Spay / neuter", "dog": 180, "cat": 120, "why": "Prevents unwanted litters and is often required by adopters."},
+    "vaccination": {"label": "Vaccine", "dog": 50, "cat": 50, "young_doses": 2, "young_months": 4, "why": "Core vaccine; puppies and kittens under 4 months need a second dose."},
+    "deworming": {"label": "Deworming", "dog": 5, "cat": 5, "why": "Removes intestinal parasites."},
+    "health_check": {"label": "Vet check", "dog": 40, "cat": 40, "why": "For animals whose care status is unknown: a vet confirms what was already done."},
+    "injury_care": {"label": "Injury treatment", "dog": 150, "cat": 150, "why": "One vet visit with treatment."}
+  },
+  "tip": {"default_percent": 10, "max_percent": 30, "label": "Optional tip to PetFinder.my to keep Care Cards running"}
+}

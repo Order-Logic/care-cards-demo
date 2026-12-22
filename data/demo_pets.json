@@ -1,0 +1,240 @@
+{
+ "note": "Fictional demo pets with Unsplash photos; not PetFinder.my listings.",
+ "pets": [
+  {
+   "id": "demo_comot",
+   "name": "Comot",
+   "featured": true,
+   "days": 87,
+   "place": "Klang",
+   "rescuer": "Kak Ana, independent rescuer",
+   "photo": "img/comot.jpg",
+   "focus": "50% 30%",
+   "alt": "A black and white cat resting her paws on a ledge, looking at the camera",
+   "found": "Found at a market in Klang",
+   "note": "Shy for a minute, then all chin scratches.",
+   "story": "She's shy for the first minute, then won't stop asking for chin scratches.",
+   "profile": {
+    "species": "cat",
+    "ageMonths": 14,
+    "gender": "female",
+    "size": 2,
+    "fur": 1,
+    "health": 1,
+    "quantity": 1,
+    "fee": 0,
+    "photos": 1,
+    "videos": 0,
+    "breed": 266,
+    "klSelangor": true,
+    "rescuerListings": 1,
+    "vaccinated": "no",
+    "dewormed": "no",
+    "sterilized": "no",
+    "description": "Comot was found at a market in Klang. She is shy at first but loves chin scratches.",
+    "photoScore": -1.0428,
+    "photoAppeal": 33.32
+   },
+   "progress": {
+    "sterilization": {
+     "raised": 120,
+     "status": "done",
+     "proof": "Klinik Haiwan Klang, 12 Jan"
+    }
+   },
+   "source": "demo"
+  },
+  {
+   "id": "demo_putih",
+   "name": "Putih",
+   "days": 143,
+   "place": "Cheras",
+   "rescuer": "Cheras Strays Team",
+   "photo": "img/putih.jpg",
+   "focus": "50% 40%",
+   "alt": "A fluffy white dog smiling in a garden",
+   "note": "Sleeps through thunderstorms. Hates baths.",
+   "profile": {
+    "species": "dog",
+    "ageMonths": 84,
+    "gender": "male",
+    "size": 3,
+    "fur": 2,
+    "health": 1,
+    "quantity": 1,
+    "fee": 0,
+    "photos": 1,
+    "videos": 0,
+    "breed": 307,
+    "klSelangor": true,
+    "rescuerListings": 12,
+    "vaccinated": "yes",
+    "dewormed": "yes",
+    "sterilized": "no",
+    "description": "Putih is a gentle senior who sleeps through thunderstorms.",
+    "photoScore": -3.3651,
+    "photoAppeal": 80.33
+   },
+   "progress": {
+    "sterilization": {
+     "raised": 90
+    }
+   },
+   "source": "demo"
+  },
+  {
+   "id": "demo_belang",
+   "name": "Belang",
+   "days": 121,
+   "place": "Klang",
+   "rescuer": "Hope Shelter Klang",
+   "photo": "img/belang.jpg",
+   "focus": "50% 35%",
+   "alt": "A brown dog lying on its back in the grass",
+   "note": "Will roll over for anyone with a biscuit.",
+   "profile": {
+    "species": "dog",
+    "ageMonths": 84,
+    "gender": "male",
+    "size": 2,
+    "fur": 1,
+    "health": 1,
+    "quantity": 1,
+    "fee": 0,
+    "photos": 1,
+    "videos": 0,
+    "breed": 307,
+    "klSelangor": true,
+    "rescuerListings": 40,
+    "vaccinated": "no",
+    "dewormed": "unsure",
+    "sterilized": "yes",
+    "description": "Belang will roll over for anyone with a biscuit.",
+    "photoScore": -1.4731,
+    "photoAppeal": 51.37
+   },
+   "progress": {
+    "vaccination": {
+     "raised": 40
+    },
+    "health_check": {
+     "raised": 32
+    }
+   },
+   "source": "demo"
+  },
+  {
+   "id": "demo_manja",
+   "name": "Manja",
+   "days": 96,
+   "place": "Klang",
+   "rescuer": "Kak Ana, independent rescuer",
+   "photo": "img/manja.jpg",
+   "focus": "50% 50%",
+   "alt": "A grey tabby cat lying on a sofa",
+   "note": "Follows you from room to room.",
+   "profile": {
+    "species": "cat",
+    "ageMonths": 12,
+    "gender": "female",
+    "size": 2,
+    "fur": 1,
+    "health": 1,
+    "quantity": 1,
+    "fee": 0,
+    "photos": 1,
+    "videos": 0,
+    "breed": 299,
+    "klSelangor": true,
+    "rescuerListings": 1,
+    "vaccinated": "no",
+    "dewormed": "unsure",
+    "sterilized": "no",
+    "description": "Manja follows you from room to room.",
+    "photoScore": -1.0022,
+    "photoAppeal": 35.4
+   },
+   "progress": {},
+   "source": "demo"
+  },
+  {
+   "id": "demo_kiki",
+   "name": "Kiki",
+   "days": 88,
+   "place": "Petaling Jaya",
+   "rescuer": "Paws Rescue KL",
+   "photo": "img/kiki.jpg",
+   "focus": "50% 35%",
+   "alt": "A black and tan dog looking at the camera",
+   "note": "Ears up the second you say walk.",
+   "profile": {
+    "species": "dog",
+    "ageMonths": 36,
+    "gender": "female",
+    "size": 1,
+    "fur": 1,
+    "health": 1,
+    "quantity": 1,
+    "fee": 0,
+    "photos": 2,
+    "videos": 0,
+    "breed": 307,
+    "klSelangor": true,
+    "rescuerListings": 5,
+    "vaccinated": "no",
+    "dewormed": "yes",
+    "sterilized": "yes",
+    "description": "Kiki's ears go up the second you say walk.",
+    "photoScore": -0.8502,
+    "photoAppeal": 46.43
+   },
+   "progress": {
+    "vaccination": {
+     "raised": 25
+    }
+   },
+   "source": "demo"
+  },
+  {
+   "id": "demo_oyen",
+   "name": "Oyen",
+   "days": 34,
+   "place": "Subang",
+   "rescuer": "Rescuer Wei Ling",
+   "photo": "img/oyen.jpg",
+   "focus": "50% 50%",
+   "alt": "An orange cat napping on a wooden floor",
+   "note": "Steals hair ties. Purrs like a motorbike.",
+   "profile": {
+    "species": "cat",
+    "ageMonths": 3,
+    "gender": "male",
+    "size": 2,
+    "fur": 1,
+    "health": 1,
+    "quantity": 1,
+    "fee": 0,
+    "photos": 3,
+    "videos": 0,
+    "breed": 266,
+    "klSelangor": true,
+    "rescuerListings": 2,
+    "vaccinated": "no",
+    "dewormed": "no",
+    "sterilized": "yes",
+    "description": "Oyen steals hair ties and purrs like a motorbike.",
+    "photoScore": -1.0472,
+    "photoAppeal": 43.78
+   },
+   "progress": {
+    "vaccination": {
+     "raised": 50
+    },
+    "deworming": {
+     "raised": 3
+    }
+   },
+   "source": "demo"
+  }
+ ]
+}

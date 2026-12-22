@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Care Cards</title>
+  <meta name="description" content="Pay for one specific thing a waiting rescue pet needs, such as a vaccine or a spay, and see the vet receipt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");</script>
+</head>
+<body>
+  <header class="top">
+    <a class="mark" href="#give">Care Cards</a>
+    <nav aria-label="Main">
+      <a href="#pets">Pets waiting</a>
+      <a href="#how">Where the money goes</a>
+      <a href="#make">For rescuers</a>
+      <a href="#impact">Impact</a>
+      <a class="pill dark" href="#pets">Give</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="view-give" class="view">
+      <section class="hero" id="give">
+        <div class="hero-text">
+          <p class="hand anim" id="hero-found">Found at a market in Klang</p>
+          <h1 class="anim d1" id="hero-title">Comot has waited 87 days for someone to choose her.</h1>
+          <p class="lede anim d2" id="hero-story">She's shy for the first minute, then won't stop asking for chin scratches. Before an adopter says yes she needs RM175 of care. You can pay for one part of it tonight.</p>
+          <div class="row anim d3">
+            <button class="pill dark big" id="hero-give" type="button">Pay for her vaccine · RM50</button>
+            <a class="pill outline big" href="#pets">Meet the others</a>
+          </div>
+          <p class="small">Comot is a fictional demo pet. Photo from Unsplash.</p>
+        </div>
+        <div class="hero-photo">
+          <img id="hero-img" src="img/comot.jpg" alt="A black and white cat resting her paws on a ledge, looking at the camera" fetchpriority="high">
+          <div class="daychip"><span class="dot pulse"></span><b id="hero-days" data-count="87" data-prefix="Day ">Day 87</b><span>still waiting</span></div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="wrap">
+          <h2 class="anim">Comot isn't unusual. Most rescued pets are missing the basics.</h2>
+          <div class="facts">
+            <div class="fact anim"><b data-count="84" data-suffix="%">84%</b><p>of listed pets lack a vaccine, a deworming or a spay.</p></div>
+            <div class="fact anim d1"><b data-count="220" data-prefix="RM">RM220</b><p>is the median cost to close one pet's care gap at a low-cost clinic.</p></div>
+            <div class="fact anim d2"><b data-count="28" data-suffix="%">28%</b><p>of listed pets are still waiting for a home after 100 days.</p></div>
+          </div>
+          <p class="small muted">From 14,993 listings in the PetFinder.my starter data; prices from SPCA Selangor's low-cost clinic list.</p>
+        </div>
+      </section>
+
+      <section class="band butter" id="how">
+        <div class="wrap">
+          <h2 class="anim">You'll see the receipt. That's the whole idea.</h2>
+          <p class="lede anim d1">Your money waits with us until the rescuer uploads the vet's receipt. No receipt, no payout.</p>
+          <div class="steps">
+            <div class="step">
+              <div class="gift anim slide"><img src="img/comot.jpg" alt=""><div><b>Aisha gave RM50</b><span>for Comot's vaccine · 9:41 pm</span></div></div>
+              <h3>You pick one thing</h3>
+              <p>A vaccine, a deworming, a spay. From RM5, with an optional tip that keeps Care Cards running.</p>
+            </div>
+            <div class="step">
+              <div class="printer watch"><div class="slip">
+                <b>Klinik Haiwan Klang</b>
+                <div class="line"><span>Vaccine, cat</span><i></i><b>RM50</b></div>
+                <span class="muted small">12 Jan · Patient: Comot</span>
+                <hr>
+              </div></div>
+              <h3>The vet prints a receipt</h3>
+              <p>The rescuer snaps it. We check the clinic, the amount, the date and every receipt before it, before a single ringgit moves.</p>
+            </div>
+            <div class="step">
+              <div class="proof watch"><img src="img/comot.jpg" alt="Comot after her vaccine"><span class="stamp">Receipt checked</span></div>
+              <h3>Then you hear from Comot</h3>
+              <p>An update card with her photo and what was done, ready to share. The money goes to the clinic or the verified rescuer.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="pets">
+        <div class="wrap">
+          <div class="head">
+            <div>
+              <h2 class="anim">They're waiting right now.</h2>
+              <p class="muted">The pets our model expects to wait longest come first. Fictional pets; payments are simulated.</p>
+            </div>
+            <div class="seg" role="group" aria-label="Show">
+              <button type="button" data-show="all" aria-pressed="true">All</button>
+              <button type="button" data-show="dog" aria-pressed="false">Dogs</button>
+              <button type="button" data-show="cat" aria-pressed="false">Cats</button>
+            </div>
+          </div>
+          <div id="pets-grid" class="grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="band ink">
+        <div class="wrap split">
+          <p class="closer">Every pet here already has someone fighting for them. You pay for the part they can't.</p>
+          <a class="pill tomato big" href="#pets">Choose a pet</a>
+        </div>
+      </section>
+    </div>
+
+    <div id="view-make" class="view" hidden>
+      <div class="wrap make">
+        <form id="pet-form" class="make-form" novalidate>
+          <div>
+            <h1>You did the hard part. Let's get them the rest.</h1>
+            <p class="lede muted">Tell us what your PetFinder.my listing already says. We'll turn it into a card that asks for exactly what your pet needs, at clinic prices you can change.</p>
+          </div>
+          <fieldset class="two">
+            <legend>The pet</legend>
+            <label>Name<input id="f-name" name="name" required maxlength="40" value="Comot"></label>
+            <label>Age (months)<input id="f-age" name="ageMonths" type="number" min="0" max="300" value="14"></label>
+            <label>Species<select id="f-species" name="species"><option value="cat" selected>Cat</option><option value="dog">Dog</option></select></label>
+            <label>Sex<select id="f-gender" name="gender"><option value="female" selected>Female</option><option value="male">Male</option><option value="group">Several animals</option></select></label>
+            <label>Animals in the listing<input id="f-quantity" name="quantity" type="number" min="1" max="20" value="1"></label>
+            <label>Health<select id="f-health" name="health"><option value="1" selected>Healthy</option><option value="2">Minor injury</option><option value="3">Serious injury</option></select></label>
+            <label>Size when grown<select id="f-size" name="size"><option value="1">Small</option><option value="2" selected>Medium</option><option value="3">Large</option><option value="4">Extra large</option></select></label>
+            <label>Fur<select id="f-fur" name="fur"><option value="1" selected>Short</option><option value="2">Medium</option><option value="3">Long</option></select></label>
+            <label>Breed<select id="f-breed" name="breed"></select></label>
+            <label>Location<select id="f-kl" name="klSelangor"><option value="1" selected>Kuala Lumpur or Selangor</option><option value="0">Another state</option></select></label>
+            <div class="full photo-pick">
+              <label for="f-photo">Photos <span class="muted">(add up to 8; we'll suggest the one most likely to draw people in)</span></label>
+              <span class="pick"><img id="f-photo-preview" src="img/comot.jpg" alt=""><span><b id="pick-title">This one, she's looking right at you</b><span id="pick-note" class="muted">Add a few photos and the photo picker suggests the best one.</span><input id="f-photo" name="photo" type="file" accept="image/*" multiple></span></span>
+              <div id="picks" class="picks" role="group" aria-label="Your photos" hidden></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Care so far</legend>
+            <div class="care" data-field="vaccinated"><span>Vaccinated</span><div class="seg" role="group" aria-label="Vaccinated"></div></div>
+            <div class="care" data-field="dewormed"><span>Dewormed</span><div class="seg" role="group" aria-label="Dewormed"></div></div>
+            <div class="care" data-field="sterilized"><span>Spayed or neutered</span><div class="seg" role="group" aria-label="Spayed or neutered"></div></div>
+          </fieldset>
+          <fieldset class="three">
+            <legend>The listing</legend>
+            <label>Photos<input id="f-photos" name="photos" type="number" min="0" max="30" value="1"></label>
+            <label>Videos<input id="f-videos" name="videos" type="number" min="0" max="10" value="0"></label>
+            <label>Fee (RM)<input id="f-fee" name="fee" type="number" min="0" max="5000" value="0"></label>
+            <label class="full">Your listings so far<input id="f-listings" name="rescuerListings" type="number" min="1" max="5000" value="1"></label>
+            <label class="full">Description<textarea id="f-desc" name="description" rows="3" maxlength="3000">Comot was found at a market in Klang. She is shy at first but loves chin scratches.</textarea></label>
+          </fieldset>
+          <p id="form-errors" class="errors" role="alert"></p>
+        </form>
+
+        <aside class="make-side">
+          <div class="riskbox">
+            <div id="risk-label">Chance Comot is still waiting after 100 days</div>
+            <div class="riskrow"><b id="risk-num">0%</b><span id="risk-note"></span></div>
+            <div class="meter"><span id="risk-bar"></span></div>
+            <div class="tips">
+              <div><b>Listings like this one waited less when</b></div>
+              <div id="tips"></div>
+              <p class="small muted">From 14,993 past listings. These go together with shorter waits; they don't guarantee one.</p>
+            </div>
+          </div>
+          <div class="receipt">
+            <div class="rhead"><h2 id="receipt-title">Comot's care receipt</h2><span class="small muted">Prices: SPCA Selangor clinic list</span></div>
+            <hr>
+            <div id="items"></div>
+            <hr>
+            <div class="total"><span>Goal</span><b id="goal">RM0</b></div>
+            <p id="price-flags" class="notice" role="status" hidden></p>
+            <canvas id="card-canvas" width="1080" height="1350" aria-label="Share image preview"></canvas>
+            <div class="row end">
+              <button id="download-card" type="button" class="pill butter">Download share image</button>
+              <button id="publish" type="button" class="pill dark">Publish Care Card</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="view-impact" class="view" hidden>
+      <section class="band">
+        <div class="wrap">
+          <h1>What Care Cards has done in this browser</h1>
+          <div id="tiles" class="tiles"></div>
+        </div>
+      </section>
+      <section class="band ink" id="honest">
+        <div class="wrap">
+          <h2 class="wide">How Care Cards keeps the money honest</h2>
+          <p class="lede">Every ringgit is tied to one care item and released only against a checked receipt. These rules run on every card, gift and receipt. Anything that trips one waits for a person instead of being refused outright.</p>
+          <ol id="rules" class="rules"></ol>
+        </div>
+      </section>
+      <section class="band" id="review">
+        <div class="wrap">
+          <h2>Waiting for a person</h2>
+          <p class="muted">In the live service this is the PetFinder.my reviewer's screen. In this demo you can play the reviewer.</p>
+          <p id="review-note" class="notice" role="status" hidden></p>
+          <div id="queue" class="queue"></div>
+        </div>
+      </section>
+      <section class="band" id="money">
+        <div class="wrap">
+          <h2 id="fr-title" class="wide">What 1,000 visitors a month could raise</h2>
+          <p class="lede muted">A planning estimate from published benchmarks, not results: Care Cards has no real donors yet. Gifts go to care in full; optional tips pay for payment fees, receipt checks and hosting.</p>
+          <div class="fr-controls">
+            <div class="seg" role="group" aria-label="Case" id="fr-case">
+              <button type="button" data-case="low" aria-pressed="false">Low</button>
+              <button type="button" data-case="mid" aria-pressed="true">Middle</button>
+              <button type="button" data-case="high" aria-pressed="false">High</button>
+            </div>
+            <label>Visitors a month<input id="fr-users" type="number" min="1" max="10000000" step="100" value="1000"></label>
+            <label>Visitors who give: <output id="fr-donor-out"></output><input id="fr-donor" type="range" min="0.5" max="15" step="0.5"></label>
+            <label>Average gift: <output id="fr-gift-out"></output><input id="fr-gift" type="range" min="5" max="120" step="0.5"></label>
+            <label>Donors who tip: <output id="fr-tip-out"></output><input id="fr-tip" type="range" min="0" max="90" step="1"></label>
+          </div>
+          <div class="tiles" id="fr-tiles"></div>
+          <figure class="fr-chart">
+            <figcaption>Raised for pet care in a month, by case</figcaption>
+            <div id="fr-bars" class="hbars"></div>
+            <div id="fr-tip-box" class="tooltip" role="status" hidden></div>
+          </figure>
+          <details class="fr-table">
+            <summary>See every number</summary>
+            <div class="scroll"><table class="stack" id="fr-table"></table></div>
+            <p class="small muted" id="fr-sources"></p>
+          </details>
+        </div>
+      </section>
+      <section class="band butter">
+        <div class="wrap prose">
+          <h2>About the risk score</h2>
+          <div id="model-card"></div>
+          <p><button id="reset" type="button" class="pill outline">Reset demo data</button></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>Care Cards, for the PetFinder.my AI Fur Good hackathon. Fictional pets, simulated payments.</span>
+    <span>Photos: Unsplash, under the Unsplash License.</span>
+  </footer>
+
+  <dialog id="give-dialog" aria-labelledby="give-title">
+    <form method="dialog" id="give-form">
+      <img id="give-img" alt="">
+      <h2 id="give-title">Fund an item</h2>
+      <p id="give-sub" class="muted"></p>
+      <label>Your gift (RM)<input id="give-amount" type="number" min="5" step="1" required></label>
+      <label>Tip to keep Care Cards running: <output id="tip-out">10%</output><input id="give-tip" type="range" min="0" max="30" value="10"></label>
+      <label>Your name, for the thank-you card<input id="give-name" maxlength="40" placeholder="Anonymous"></label>
+      <div class="hp" aria-hidden="true"><label>Website<input id="give-website" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="sim">Simulated payment. No money moves in this demo.</p>
+      <p id="give-errors" class="errors" role="alert"></p>
+      <div class="row end"><button value="cancel" class="pill outline" formnovalidate>Cancel</button><button id="give-confirm" value="ok" class="pill tomato">Give</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="proof-dialog" aria-labelledby="proof-title">
+    <form method="dialog" id="proof-form">
+      <h2 id="proof-title">Add the vet receipt</h2>
+      <p class="muted">For the rescuer. The receipt is checked before the money is released, and it stays private: donors see your pet, not the receipt.</p>
+      <label>Photo of the receipt<input id="proof-image" type="file" accept="image/*" required></label>
+      <label>Clinic name, as printed<input id="proof-clinic" maxlength="80" placeholder="Klinik Haiwan Klang" required></label>
+      <div class="two"><label>Total on the receipt (RM)<input id="proof-amount" type="number" min="1" step="0.01" required></label>
+        <label>Date on the receipt<input id="proof-date" type="date" required></label></div>
+      <p id="proof-errors" class="errors" role="alert"></p>
+      <div class="row end"><button value="cancel" class="pill outline" formnovalidate>Cancel</button><button id="proof-confirm" value="ok" class="pill dark">Mark as done</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="update-dialog" aria-labelledby="update-title">
+    <h2 id="update-title">Your update card</h2>
+    <canvas id="update-canvas" width="1080" height="1350" aria-label="Update card"></canvas>
+    <div class="row end"><button id="download-update" class="pill butter" type="button">Download</button><button id="close-update" class="pill dark" type="button">Close</button></div>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
