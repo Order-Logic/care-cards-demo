@@ -257,4 +257,13 @@ dialog h2 { font-size: 28px; max-width: none; }
   fieldset.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .top nav a:not(.pill) { padding: 10px 8px; font-size: 15px; }
 }
+/* phones: a compact header that scrolls away, links on one row you can swipe */
+@media (max-width: 600px) {
+  .top { position: static; padding-block: 10px; gap: 6px; }
+  .top nav { flex-wrap: nowrap; overflow-x: auto; width: 100%; gap: 4px; scrollbar-width: none; margin-inline: -6px; }
+  .top nav::-webkit-scrollbar { display: none; }
+  .top nav a { flex: none; white-space: nowrap; }
+  .top nav a:not(.pill) { padding: 10px 8px; font-size: 15px; }
+  .top nav .pill { min-height: 40px; padding-inline: 16px; }
+}
 @media (max-width: 480px) { .top nav a[href="#how"] { display: none; } fieldset.two, fieldset.three { grid-template-columns: minmax(0, 1fr); } .hero-photo { min-height: 320px; } }
